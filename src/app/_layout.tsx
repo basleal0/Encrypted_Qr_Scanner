@@ -1,3 +1,5 @@
+import 'react-native-get-random-values'; // MUST BE LINE 1
+import { Stack } from "expo-router";
 import { DarkTheme, DefaultTheme, ThemeProvider } from 'expo-router';
 import * as SplashScreen from 'expo-splash-screen';
 import { useColorScheme } from 'react-native';
